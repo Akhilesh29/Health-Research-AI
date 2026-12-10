@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Loader2, MapPin, Navigation, Plus, X } from 'lucide-react';
-import { assessSymptoms, Assessment, Likelihood } from '../../api/_lib/conditions';
-import { CarePlace, NearbyBundle, findNearby } from '../../api/_lib/nearby';
+import { assessSymptoms, Assessment, Likelihood, CarePlace, NearbyBundle, findNearby } from '../../api/places';
 
 const COMMON_SYMPTOMS = [
   'Fever',

@@ -22,7 +22,7 @@ function placesDevApi(): Plugin {
         for await (const chunk of req) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
         try {
           const body = JSON.parse(Buffer.concat(chunks).toString() || '{}');
-          const { findNearby } = await import('./api/_lib/nearby');
+          const { findNearby } = await import('./api/places');
           const result = await findNearby(body);
           res.statusCode = 200;
           res.setHeader('Content-Type', 'application/json');
