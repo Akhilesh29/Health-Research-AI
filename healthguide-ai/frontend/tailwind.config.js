@@ -1,46 +1,26 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
-      colors: {
-        brand: {
-          50:  '#fff1f1',
-          100: '#ffe1e1',
-          200: '#ffc7c7',
-          300: '#ffa0a0',
-          400: '#ff6b6b',
-          500: '#f83b3b',
-          600: '#e51d1d',
-          700: '#c11414',
-          800: '#a01414',
-          900: '#841717',
-          950: '#480707',
-        },
-      },
       fontFamily: {
-        // Apple-style system font stack (San Francisco-like).
         body: [
           '-apple-system',
           'BlinkMacSystemFont',
+          '"SF Pro Text"',
+          '"SF Pro Display"',
+          'system-ui',
           '"Segoe UI"',
-          'Roboto',
-          '"Helvetica Neue"',
-          'Arial',
           'sans-serif',
         ],
-        // Use the same stack for headings to keep the Apple-like feel consistent.
         display: [
           '-apple-system',
           'BlinkMacSystemFont',
-          '"Segoe UI"',
-          'Roboto',
-          '"Helvetica Neue"',
-          'Arial',
+          '"SF Pro Display"',
+          '"SF Pro Text"',
+          'system-ui',
           'sans-serif',
         ],
-        mono: ['"JetBrains Mono"', 'monospace'],
       },
       animation: {
         'fade-in': 'fadeIn 0.4s ease forwards',
