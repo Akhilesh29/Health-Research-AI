@@ -283,10 +283,20 @@ export default function HomePage() {
             </span>
             <p className="text-sm font-semibold tracking-tight">Health Research AI</p>
           </div>
-          <p className="flex items-center gap-1.5 text-xs text-neutral-500">
-            <MapPin size={13} />
-            {locationLabel}
-          </p>
+          <div className="flex shrink-0 items-center gap-3">
+            <a
+              href="https://buymeacoffee.com/akhilesh29"
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-full bg-neutral-950 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-neutral-700"
+            >
+              Buy me a coffee
+            </a>
+            <p className="hidden items-center gap-1.5 text-xs text-neutral-500 sm:flex">
+              <MapPin size={13} />
+              {locationLabel}
+            </p>
+          </div>
         </div>
       </header>
 
